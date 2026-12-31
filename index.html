@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -31,7 +32,8 @@ button.secondary{background:#fff;border:1px solid #efd5df;box-shadow:none;font-s
 .actions{margin-top:12px;display:flex;flex-wrap:wrap;justify-content:center}
 .page-kicker{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#b27691;margin-bottom:12px}
 .quote{background:#fff4f7;border-left:4px solid #e5a4bb;padding:15px 18px;border-radius:12px;text-align:left;font-family:Georgia,serif;font-style:italic;margin:8px 0 18px;line-height:1.6}
-.final-heart{font-size:65px;margin:5px 0 12px;animation:pulse 1.4s infinite}@keyframes pulse{50%{transform:scale(1.12)}}
+.final-heart{font-size:65px;margin:5px 0 12px;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{transform:scale(1.12)}}
 footer{text-align:center;color:#987b8a;font-size:12px;margin-top:15px}
 @media(max-height:760px){.card{min-height:unset;padding-top:24px;padding-bottom:24px}.illustration{height:135px}.bunny{font-size:80px}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
@@ -45,55 +47,156 @@ footer{text-align:center;color:#987b8a;font-size:12px;margin-top:15px}
     <div class="illustration"><div class="bunny" id="art">💗</div></div>
     <div class="page-kicker" id="kicker">A little note from my heart</div>
     <h1 id="heading">Hi... Shubhada</h1>
-    <p id="message">Can we talk for a moment? There's something important I want to tell you..</p>
+    <p id="message">Can we talk for a moment? There's something important I want to tell you.</p>
     <div class="quote" id="quote" hidden></div>
     <div class="actions" id="actions"></div>
     <div class="small" id="hint">Made with love, just for you ♡</div>
   </section>
   <footer>Take your time. There's no pressure. ♡</footer>
 </main>
+
 <script>
 const pages = [
- {art:"💗👩‍❤️‍👨💖",kicker:"A little note from my heart",title:"Hi.. Shubhada",body:"Can we talk for a moment? There's something important I want to tell you.",button:"Continue ♥",hint:"I made this with a sincere heart."},
- {art:"💗",kicker:"First, I want you to know",title:"You matter to me",body:"You are not just a part of my life. The moments we've shared, the laughter, the little conversations and the memories we made mean so much to me.",button:"Read my heart ♥",hint:"Some memories stay precious forever."},
- {art:"🥺",kicker:"I need to take responsibility",title:"I'm truly sorry",body:"I know my anger and the words I said hurt you. Telling you to leave was wrong. You did not deserve to hear that from me. I am not going to make excuses for it. I am sorry.",button:"There's more I want to say ♥",hint:"An apology means taking responsibility."},
- {art:"🌷",kicker:"What I should have done",title:"You deserved gentleness",body:"I should have listened calmly, understood your feelings and spoken with respect—even when I was upset. I cannot change those words, but I can work on how I respond from now on.",button:"My promise ♥",hint:"I want my actions to support my words."},
- {art:"🫶",kicker:"A promise, not just words",title:"I want to do better",body:"I will work on controlling my anger, pausing before I speak and listening without trying to win an argument. I want you to feel safe, respected and valued with each other. I know trust takes time, and I am ready to show change through my actions.",button:"One last thing ♥",hint:"You don't have to decide anything right now."},
- {art:"💞",kicker:"From the bottom of my heart",title:"Can we begin gently?",body:"I miss you, and I hope that one day we can talk, understand each other and rebuild our happiness—at a pace that feels right for both of us. I love you. I will respect your feelings and give you the time you need.",button:"Send a little love ♥",hint:"Whatever you feel, your feelings matter."}
+
+{
+ art:"💗👩‍❤️‍👨💖",
+ kicker:"A little note before the new year",
+ title:"Hi... Shubhada 🥰",
+ body:"Heyyyy Cutiepieee! 🥰💕 Hiiii my favourite person! First of all, take a deep breath and give me your cutest smile! 😊 I made this little surprise just for you! Before we step into a brand-new year, there are a few things I've been wanting to tell you from the bottom of my heart. Some sweet, some emotional and some very special. 🥹💗 So, forget everything for a moment, relax and come along with me. Ready, my Cutiepie? 🐰💕",
+ button:"Let's Begin ❤️",
+ hint:"A little surprise, made with lots of love!"
+},
+
+{
+ art:"🥺💔",
+ kicker:"Looking back with honesty",
+ title:"I Know I've Made Mistakes",
+ body:"I know I'm not perfect. I know I've made mistakes, sometimes knowingly and sometimes without even realising how much my words or behaviour could hurt you. There were moments when I should have understood you, but instead I reacted with anger. There were times when I should have listened, but I chose to argue. And there were moments when you deserved love, care and understanding, but I couldn't give you what you needed. I'm truly, genuinely and wholeheartedly SORRY! 😔💔 I'm not writing this to justify my mistakes. I'm writing this because I recognise them and I want to become a better person. You deserved better, and I'm sorry for the times I failed to give you that. 🥹❤️",
+ button:"I Have More to Say 💗",
+ hint:"No excuses. Just an honest apology."
+},
+
+{
+ art:"🫂💞",
+ kicker:"One little request from my heart",
+ title:"Please Let Everything Go 🥹",
+ body:"Whatever mistakes I've made, whatever wrong words I've spoken and whatever misunderstandings have happened between us... Please, if your heart allows, let them go. ❤️ I'm not asking you to pretend that nothing happened or to forget the feelings you went through. I just wish we wouldn't carry all the sadness, anger and pain into another year. Life is too precious, and the moments we share are too special to be lost in endless arguments and misunderstandings. Let's forgive each other, learn from our mistakes and leave the unnecessary negativity behind. A little forgiveness, a little understanding and a lot of love... That's all I wish for! 🫂❤️ Can we leave the past behind? 🥺",
+ button:"One More Thing 🌷",
+ hint:"Let's leave the pain behind, little by little."
+},
+
+{
+ art:"🌸🦋🌷",
+ kicker:"A fresh beginning",
+ title:"Let's Start Fresh! ✨",
+ body:"Imagine starting this new year with a fresh mind, a peaceful heart and a beautiful smile. 😊 No unnecessary arguments. No ego between us. No bringing up every old mistake. No allowing misunderstandings to create distance. Instead, let's have more laughter, more beautiful conversations, more care, more respect and more unforgettable memories. 🥰 Let's learn to understand each other even when things aren't easy. Let's become each other's comfort rather than each other's worry. I don't want a perfect relationship. I want a relationship where two imperfect people keep choosing to understand, respect and support each other. Let's make 2027 a beautiful chapter of our lives! ❤️🌈",
+ button:"My Promise to You 🫶",
+ hint:"New Year, New Beginning, New Happiness!"
+},
+
+{
+ art:"🫶💝",
+ kicker:"A promise from my heart",
+ title:"A Few Promises for You ❤️",
+ body:"I cannot promise that I'll never make a mistake again, because I'm human too. But I can promise that I'll keep learning, improving and making genuine efforts. ❤️ I'll try to control my anger. I'll think before speaking. I'll listen to you and understand your feelings. I'll respect you even when we disagree. I'll never take your presence and efforts for granted. I'll try to make you smile, not cry. I'll work on becoming someone with whom you can feel respected, understood and emotionally safe. And most importantly, I want my actions to speak louder than my words. I know beautiful relationships aren't built in one day. They need patience, trust, respect and continuous efforts from both hearts. I want to do my part sincerely. Every single day. 🥹❤️",
+ button:"My New Year Wish 🎆",
+ hint:"Promises mean something when actions follow."
+},
+
+{
+ art:"🎆💞🥳",
+ kicker:"From the bottom of my heart",
+ title:"Happy New Year 2027! ❤️",
+ body:"3... 2... 1... HAPPY NEW YEAR! 🎉🥳❤️ Yayyyyy! A brand-new year has arrived! Happy New Year to my favourite person! 💗 May this year bring you endless happiness, good health, success, peace and everything your beautiful heart wishes for. May you achieve all your dreams, smile a little more, worry a little less and find countless reasons to be happy. 🌸 And my special wish for us... May this year give us a chance to understand each other better, heal whatever has been hurting, rebuild trust and create beautiful memories together. I don't know exactly what the future holds, but I genuinely hope it holds more happiness, kindness and togetherness for us. Thank you for being such an important part of my life. Whatever happened yesterday, I hope tomorrow gives us a reason to smile again. Let's welcome 2027 with a fresh mind, fresh hopes and lots of positivity! ❤️✨ HAPPY NEW YEAR, MY CUTIEPIE! 🥳💋❤️ Sending you the biggest virtual huggggg! 🫂🤗 Love youuu! ❤️",
+ button:"Send You a Hug 💌",
+ hint:"Here's to new beginnings and beautiful memories! ❤️"
+}
+
 ];
+
 let current=0;
 const $=id=>document.getElementById(id);
+
 function render(){
  const p=pages[current];
  $("card").style.opacity="0";
  $("card").style.transform="translateY(8px)";
  setTimeout(()=>{
-  $("art").textContent=p.art;$("kicker").textContent=p.kicker;$("heading").textContent=p.title;$("message").textContent=p.body;$("hint").textContent=p.hint;
+  $("art").textContent=p.art;
+  $("kicker").textContent=p.kicker;
+  $("heading").textContent=p.title;
+  $("message").textContent=p.body;
+  $("hint").textContent=p.hint;
   $("quote").hidden=true;
   $("actions").innerHTML="";
-  const next=document.createElement("button");next.textContent=p.button;next.onclick=advance;$("actions").appendChild(next);
-  if(current>0){const back=document.createElement("button");back.className="secondary";back.textContent="← Back";back.onclick=()=>{current--;render()};$("actions").appendChild(back)}
-  $("progress").innerHTML=pages.map((_,i)=>`<span class="dot ${i<=current?"active":""}"></span>`).join("");
-  $("card").style.opacity="1";$("card").style.transform="translateY(0)";
+
+  const next=document.createElement("button");
+  next.textContent=p.button;
+  next.onclick=advance;
+  $("actions").appendChild(next);
+
+  if(current>0){
+   const back=document.createElement("button");
+   back.className="secondary";
+   back.textContent="← Back";
+   back.onclick=()=>{current--;render()};
+   $("actions").appendChild(back);
+  }
+
+  $("progress").innerHTML=pages.map((_,i)=>
+   `<span class="dot ${i<=current?"active":""}"></span>`
+  ).join("");
+
+  $("card").style.opacity="1";
+  $("card").style.transform="translateY(0)";
  },180);
 }
+
 function advance(){
- if(current<pages.length-1){current++;render();sparkle()}
- else{
+ if(current<pages.length-1){
+  current++;
+  render();
+  sparkle();
+ }else{
   $("actions").innerHTML="";
-  const copy=document.createElement("button");copy.textContent="Copy message 💌";copy.onclick=()=>{
-   const msg="I'm truly sorry for the hurt I caused. I know my anger and words were wrong. I want to listen, respect your feelings and show real change through my actions. I miss us, and I hope we can talk gently when you're ready.";
-   if(navigator.clipboard?.writeText){navigator.clipboard.writeText(msg).then(()=>copy.textContent="Copied 💗").catch(()=>copy.textContent="Please select the message above");}
-   else copy.textContent="Please select the message above";
+
+  const copy=document.createElement("button");
+  copy.textContent="Copy New Year Wish 💌";
+  copy.onclick=()=>{
+   const msg="I know I've made mistakes, and I'm genuinely sorry for the hurt I caused. If your heart allows, please let them go. Let's welcome 2027 with a fresh mind, more understanding, kindness and love. I promise to keep learning and improving through my actions. Wishing you happiness, good health, peace and success. Happy New Year, Shubhada! ❤️🥰";
+
+   if(navigator.clipboard?.writeText){
+    navigator.clipboard.writeText(msg)
+    .then(()=>copy.textContent="Copied 💗")
+    .catch(()=>copy.textContent="Please select the message above");
+   }else{
+    copy.textContent="Please copy the message manually";
+   }
   };
-  const restart=document.createElement("button");restart.className="secondary";restart.textContent="Read again ↺";restart.onclick=()=>{current=0;render()};
+
+  const restart=document.createElement("button");
+  restart.className="secondary";
+  restart.textContent="Read Again ↺";
+  restart.onclick=()=>{current=0;render()};
+
   $("actions").append(copy,restart);
-  $("hint").textContent="You can share these words in your own time. ♡";
+  $("hint").textContent="With love and heartfelt New Year wishes, Shubhada. ❤️";
  }
 }
+
 function sparkle(){
- for(let i=0;i<9;i++){const h=document.createElement("span");h.className="heart";h.textContent=["♡","♥","✿"][i%3];h.style.left=(Math.random()*100)+"%";h.style.fontSize=(15+Math.random()*22)+"px";h.style.animationDuration=(3+Math.random()*3)+"s";$("hearts").appendChild(h);setTimeout(()=>h.remove(),6500)}
+ for(let i=0;i<9;i++){
+  const h=document.createElement("span");
+  h.className="heart";
+  h.textContent=["♡","♥","✿"][i%3];
+  h.style.left=(Math.random()*100)+"%";
+  h.style.fontSize=(15+Math.random()*22)+"px";
+  h.style.animationDuration=(3+Math.random()*3)+"s";
+  $("hearts").appendChild(h);
+  setTimeout(()=>h.remove(),6500);
+ }
 }
+
 render();
 </script>
 </body>
